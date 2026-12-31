@@ -25,4 +25,4 @@ jobs:
           else
             git clone -b main "https://github.com/${{ github.repository }}.git" "$APP"
           fi
-          EOF
+          EOF 
